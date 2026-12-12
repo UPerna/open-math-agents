@@ -1,0 +1,13 @@
+This source checkpoint does not claim authorship of the existing Hilbert–Smith formalizations.
+Sources adapted from:
+- Cameron-Lyons, Left to Solve PR 174315, with R1 credits to tkaiman and MechaNuggan.
+- longvvy, Left to Solve PR 225517, H2 (local and global Newman proofs).
+- BAIPIAOKER, Left to Solve PR 190001, analytic NSS, adapted from A. Dabrowski.
+- The Formal Conjectures Authors, LieGroupPresentation (Apache 2.0).
+The pinned Dabrowski repository is an external dependency, not included in this archive.
+
+Public source provenance:
+- Left to Solve open-math-agents: https://github.com/lefttosolve2/open-math-agents/blob/main/LICENSE (Apache 2.0).
+- The older Dabrowski source used by the analytic adaptation is Apache 2.0 at b75523f0036bc857f31620ee18af970151036311:
+  https://github.com/adbrw/HS_proof/blob/b75523f0036bc857f31620ee18af970151036311/LICENSE
+- The newer c51a2d5 HS_proof dependency is fetched separately from upstream; no license is asserted for that checkout.

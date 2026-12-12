@@ -1,0 +1,5 @@
+Lean: 4.35.0-rc3 (470d5ce1400764999581fd26d5d72b00d990b0f4)
+Dabrowski HS_proof: c51a2d5da2d2264372908b1284bb6b655948a38f
+Mathlib: 1a547d8a48a8fa7877d2decb69d7294723bb0187
+TauCeti: c7af81f021f76fa11afcd61c894e5fc861ab6e78
+Formal Conjectures statement/analytic presentation source: 9097e2f90e66d2f6244209cb1c07f7120d17ec53

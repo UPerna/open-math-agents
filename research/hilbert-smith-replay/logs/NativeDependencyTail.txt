@@ -1,0 +1,40 @@
+warning: HSFormal/LTheory/Model/UnionRelSum.lean:425:0: automatically included section variable(s) unused in theorem `HSFormal.LTheory.UnionSum.THns_block`:
+  [Linear ℚ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Linear ℚ V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9325/9343] Built HSFormal.LTheory.Model.NegK.High.RegMatrix (47s)
+✔ [9326/9343] Built HSFormal.LTheory.Model.NegK.High.Induction (28s)
+✔ [9327/9343] Built HSFormal.LTheory.Model.NegK.High.CornerPZ (31s)
+✔ [9328/9343] Built HSFormal.LTheory.Model.UnionRel (27s)
+✔ [9329/9343] Built HSFormal.LTheory.Model.NegK.High.RegKarFib (36s)
+✔ [9330/9343] Built HSFormal.LTheory.Model.NegK.High.BassSplitting (37s)
+✔ [9331/9343] Built HSFormal.Inputs.Lemma7 (499s)
+✔ [9332/9343] Built HSFormal.Inputs.GY.Gleason (518s)
+✔ [9333/9343] Built HSFormal.LTheory.Model.NegK.High.RegKar (33s)
+✔ [9334/9343] Built HSFormal.Inputs.GY.GleasonLemma (522s)
+✔ [9335/9343] Built HSFormal.Inputs.GY.WeakGleason (33s)
+✔ [9336/9343] Built HSFormal.Inputs.GY.NSSIsLie (31s)
+✔ [9337/9343] Built HSFormal.HilbertSmith (34s)
+⚠ [9338/9343] Built HSFormal.HilbertSmithModel (45s)
+warning: HSFormal/HilbertSmithModel.lean:95:43: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HSFormal/HilbertSmithModel.lean:104:41: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9339/9343] Built HSFormal.HilbertSmithFinal (43s)
+✔ [9340/9343] Built HSFormal.HilbertSmithNegK (52s)
+✔ [9341/9343] Built HSFormal.Universe (53s)
+✔ [9342/9343] Built FCSolution (46s)
+Build completed successfully (9343 jobs).
+'DeskHilbertSmith.h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HSFormal.Lemma7.compactTorsionFreeContainsPadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+NATIVE_H3_REPLAY_COMPLETE

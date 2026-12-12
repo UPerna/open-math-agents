@@ -1,0 +1,3 @@
+'HSBridge.general_hilbert_smith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert5.hilbert_smith_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXACT_GENERAL_HILBERT_SMITH_NATIVE_PASS
